@@ -1,0 +1,9 @@
+* tm
+
+Common Lisp formalized iteration library.
+
+|---------+----------------------------------------|
+| source  | git:https://github.com/Antigonus/tm.git |
+| commit  | da190da                                |
+| systems | tm                                     |
+|---------+----------------------------------------|
